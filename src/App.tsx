@@ -436,9 +436,6 @@ function App() {
               <div className="folder-shadow" />
             </div>
 
-            <div className="folder-note note-bottom">
-              <span>MADE WITH CURIOSITY</span>
-            </div>
             <button
               className="folder-toggle"
               type="button"
